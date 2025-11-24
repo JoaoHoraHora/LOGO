@@ -1,0 +1,93 @@
+@import url(./global.css);
+
+/*Header*/
+
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-white);
+    padding: 30px;
+    border-bottom: 1px solid var(--color-black);
+}
+
+.header-content{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.header-nav nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+}
+
+.header-nav nav ul li a{
+    color: var(--color-black);
+    font-family: var(--font-family);
+    text-decoration: none;
+}
+
+.header-btn a{
+    color: var(--color-white);
+    background-color: var(--color-blue);
+    border-radius: 6px;
+    padding: 8px 24px;
+    text-decoration: none;
+    font-family: var(--font-family);
+}
+
+
+/*Main*/
+
+.main-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 75px;
+    gap: 50px;
+    background-color: var(--color-lightblue);
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.main-content h1{
+    width: 515px;
+    font-family: var(--font-family);
+    line-height: 1.75;
+}
+
+.main-content p{
+    width: 520px;
+    font-family: var(--font-family);
+}
+
+.main-btn{
+    display: flex;
+    gap: 10px;
+}
+
+.main-btn-first{
+    color: var(--color-white);
+    background-color: var(--color-blue);
+    padding: 8px 55px;
+    border-radius: 10px;
+    font-family: var(--font-family);
+    text-decoration: none;
+}
+
+.main-btn-second{
+    color: var(--color-blue);
+    background-color: var(--color-white);
+    padding: 8px 55px;
+    border: 1px solid var(--color-blue);
+    border-radius: 10px;
+    text-decoration: none;
+    font-family: var(--font-family);
+}
